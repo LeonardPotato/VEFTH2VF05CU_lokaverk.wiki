@@ -15,7 +15,7 @@ a)Eggert Aron
 b)Vefsíða sem heldur utanum lista yfir hluti sem þarf að gera
 c)
 d)Á ekki við.
-e)
-f)
+e)Þessi vefsíða er to do listi
+f)Láta inn virkni til að senda notification til notanda td.
 g)Á ekki við
 
